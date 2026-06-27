@@ -1,0 +1,11 @@
+# ModelSim compiled library
+sim/work/
+
+# ModelSim log files
+transcript
+sim/transcript
+*.log
+vsim.wlf
+
+# Claude Code internal settings
+.claude/
